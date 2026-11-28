@@ -8028,7 +8028,7 @@ x https://github.com/laravel/laravel
 - https://github.com/goreleaser/goreleaser
 - https://github.com/gorgonia/gorgonia
 - https://github.com/gorilla/csrf
-- https://github.com/gorilla/mux
+x https://github.com/gorilla/mux
 x https://github.com/gortc/sdp
 x https://github.com/gosimple/slug
 x https://github.com/gosuri/go-store
