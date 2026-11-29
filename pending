@@ -8026,7 +8026,7 @@ x https://github.com/laravel/laravel
 - https://github.com/goraz/onion
 - https://github.com/gordonklaus/portaudio
 - https://github.com/goreleaser/goreleaser
-- https://github.com/gorgonia/gorgonia
+x https://github.com/gorgonia/gorgonia
 x https://github.com/gorilla/csrf
 x https://github.com/gorilla/mux
 x https://github.com/gortc/sdp
